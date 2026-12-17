@@ -1,0 +1,34 @@
+{
+  "name": "@marketxmaker/slippage-calc",
+  "version": "1.0.0",
+  "description": "Single-venue spot order book VWAP fill and slippage estimator for TypeScript & Node.js.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "mxm-slippage-calc": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/src/cli.js --file sample-book.json --side buy --amount 5000"
+  },
+  "keywords": [
+    "crypto",
+    "slippage",
+    "vwap",
+    "orderbook",
+    "spot-execution",
+    "market-making"
+  ],
+  "author": "MXM — Market X Maker <marketxmaker.contact@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
